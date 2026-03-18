@@ -1,0 +1,37 @@
+/* inject.css */
+
+/* Global Hiding when Focus Mode is ON */
+html.yt-focus-mode-on ytd-browse[page-subtype="home"],
+html.yt-focus-mode-on ytd-browse[page-subtype="trending"],
+html.yt-focus-mode-on ytd-browse[page-subtype="explore"] {
+    display: none !important;
+}
+
+/* Hide Shorts */
+html.yt-focus-mode-on ytd-rich-shelf-renderer,
+html.yt-focus-mode-on ytd-reel-shelf-renderer,
+html.yt-focus-mode-on ytd-reel-item-renderer,
+html.yt-focus-mode-on ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.yt-focus-mode-on ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html.yt-focus-mode-on ytd-video-renderer:has(a[href^="/shorts/"]) {
+    display: none !important;
+}
+
+/* Hide Sidebar/Recommendations */
+html.yt-focus-mode-on #secondary,
+html.yt-focus-mode-on ytd-watch-next-secondary-results-renderer,
+html.yt-focus-mode-on .ytp-ce-element,
+html.yt-focus-mode-on .ytp-endscreen-content,
+html.yt-focus-mode-on .ytp-upnext {
+    display: none !important;
+}
+
+/* Hide Ads */
+html.yt-focus-mode-on #masthead-ad,
+html.yt-focus-mode-on ytd-ad-slot-renderer,
+html.yt-focus-mode-on .ytd-video-masthead-ad-v3-renderer,
+html.yt-focus-mode-on .ytd-player-legacy-desktop-watch-ads-renderer {
+    display: none !important;
+}
+
+/* NOTE: Comments are KEPT VISIBLE here as requested implicitly after previous removal issues */
