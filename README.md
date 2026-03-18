@@ -14,6 +14,10 @@ Algorithms are designed to keep you scrolling. **Intent-Based Focus** is designe
 - **Clean Master Toggle**: A minimalist switch to enable/disable the focus layer instantly.
 - **Advanced Navigation Guard**: Efficiently handles YouTube's Single Page Application (SPA) navigation.
 
+## Toggle and View after enabling this extension
+
+<img width="2940" height="1682" alt="image" src="https://github.com/user-attachments/assets/7c1af7be-7833-4251-a54b-d859072891cb" />
+
 ## Setup & Installation
 1. Download or clone this repository.
 2. Open Chrome and navigate to `chrome://extensions/`.
@@ -32,3 +36,6 @@ Algorithms are designed to keep you scrolling. **Intent-Based Focus** is designe
 
 ---
 *Intent over Algorithm.*
+
+
+
